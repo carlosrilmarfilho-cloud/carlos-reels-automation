@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-17T21:16:46.570615+00:00",
+  "started_at": "2026-12-17T23:35:19.249703+00:00",
   "mode": "trial",
   "stage": "auth",
   "success": false,
   "error_type": "InstagramAPIError",
-  "error": "Instagram API 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"AbSegR3BpaTWq5fXaCxCk-U\"}}",
-  "finished_at": "2026-12-17T21:16:47.259684+00:00"
+  "error": "Instagram API 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"Aa5DaeFwckknLD-HqqRdRTJ\"}}",
+  "finished_at": "2026-12-17T23:35:19.589215+00:00"
 }
